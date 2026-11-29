@@ -23,7 +23,7 @@
 set -euo pipefail
 
 APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-CADCRAFT_REF="${CADCRAFT_REF:-2721aa8982478bc459b203f5a1d2c7d7d154f5ce}"
+CADCRAFT_REF="${CADCRAFT_REF:-4118ce9a8f7edd42825d358030e946d2b70eb24b}"
 SRC="${1:-$APP_DIR/build/cadcraft}"
 PATCH="$APP_DIR/patches/cadcraft-nextcloud.patch"
 OUT="$APP_DIR/web"
